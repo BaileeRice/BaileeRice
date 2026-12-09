@@ -1,10 +1,6 @@
-### Hi there, Bailee here! 👋
+The home to all my personal projects and my past coursework.
 
-Came across the subject of data science after graduating with a Business Management degree, been hooked ever since. Recently completed a rigorous UNCC bootcamp for Data Analytics in Nov 2022. I'm not sure where I fit in the dataspace as of yet but im eager to learn. Meanwhile, this will be the home to all my personal projects along with my past coursework.
-
-- 📫 How to reach me: Baileerice@gmail.com | [LinkedIn](https://www.linkedin.com/public-profile/settings?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact-info%3BXACAFJ7bSNCYFXaeVE6NhA%3D%3D)
-
-- :writing_hand: Tools ive dabbled in:
+Tools ive dabbled in:
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
