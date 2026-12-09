@@ -20,8 +20,3 @@ Tools ive dabbled in:
 ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-
-[![Bailee’s github stats](https://github-readme-stats.vercel.app/api?username=BaileeRice)](https://github.com/BaileeRice)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BaileeRice&layout=compact)](https://github.com/BaileeRice)
-              
